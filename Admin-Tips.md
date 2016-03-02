@@ -10,7 +10,7 @@ New blog post properties, and their options:
  * Strategy and Design
  * Project Management and Process
  * Culture, Community, and Business
-* **expertise** (These will appear on the following "What We Do" detail pages. Only three will appear at any given time.)
+* **expertise** (These will appear on the following "What We Do" detail pages. Only the three most recent "expertise" tagged posts will appear at any given time.)
  * Content Strategy & Metrics
  * Website Design & User Experience
  * CRM & Engagement Tools
