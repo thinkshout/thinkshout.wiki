@@ -1,19 +1,19 @@
-# Tips intended to provide our site admin with the tools they need to add content to thinkshout.com
+# Admin Tips for thinkshout.com
 ---
 
 ## Blog Posts
 Directory Path: thinkshout > blog > _posts
 New blog post properties, and their options (if applicable):
 * category (Blog posts are filtered by category on the blog landing page)
-** Technology and Innovation
-** Strategy and Design
-** Project Management and Process
-** Culture, Community, and Business
+ * Technology and Innovation
+ * Strategy and Design
+ * Project Management and Process
+ * Culture, Community, and Business
 * expertise (These will appear on the following "What We Do" detail pages. Only three will appear at any given time)
-** Content Strategy & Metrics
-** Website Design & User Experience
-** CRM & Engagement Tools
-** Web Application Development
+ * Content Strategy & Metrics
+ * Website Design & User Experience
+ * CRM & Engagement Tools
+ * Web Application Development
 
 ## Team
 Directory Path: thinkshout > _team
