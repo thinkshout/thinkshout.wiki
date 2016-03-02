@@ -2,7 +2,7 @@
 ---
 
 ## Blog Posts
-Directory Path: thinkshout > blog > _posts
+Directory Path: `thinkshout > blog > _posts`
 New blog post properties, and their options (if applicable):
 * **category** (Blog posts are filtered by category on the blog landing page)
  * Technology and Innovation
@@ -16,7 +16,7 @@ New blog post properties, and their options (if applicable):
  * Web Application Development
 
 ## Team
-Directory Path: thinkshout > _team
+Directory Path: `thinkshout > _team`
 
 Team members have their own markdown files, i.e. `stephanie-gutowski.md`. Creating a new team file in the directory will automatically order the file appropriately. The order for which these files are listed in the directory indicates the order for which the team members will appear on the page. Small council members will need numbers in front of the file name so their profile pops up to the top of the list, i.e. `01.lev-tsypin.md`.
 
