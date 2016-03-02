@@ -3,7 +3,8 @@
 
 ## Blog Posts
 Directory Path: `thinkshout > blog > _posts`
-New blog post properties, and their options (if applicable):
+
+New blog post properties, and their options:
 * **category** (Blog posts are filtered by category on the blog landing page)
  * Technology and Innovation
  * Strategy and Design
