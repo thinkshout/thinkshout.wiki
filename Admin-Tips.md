@@ -21,3 +21,8 @@ Directory Path: `thinkshout > _team`
 
 Team members have their own markdown files, i.e. `stephanie-gutowski.md`. Creating a new team file in the directory will automatically order the file appropriately. The order for which these files are listed in the directory indicates the order for which the team members will appear on the page. Small council members will need numbers in front of the file name so their profile pops up to the top of the list, i.e. `01.lev-tsypin.md`.
 
+## Careers
+Directory Path: `thinkshout > careers`
+
+### Career Teasers
+These appear on the career landing page, i.e. http://thinkshout.com/careers/. They consist of a title and a blurb. Mark "true" under the "active" option, if we are currently hiring that position, and "false" if not.
