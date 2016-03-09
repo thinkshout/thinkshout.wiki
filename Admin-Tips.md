@@ -11,7 +11,7 @@ New blog post properties, and their options:
  * strategy
  * technology
 
-* **expertise tags** - These will appear on the following "What We Do" detail pages. Only the three most recent expertise-type tagged posts will appear at any given time. Here are the following expertise-type tags - to use them, simply add these tags to the "tags" property in the blog:
+* **Expertise Tags** - These will appear on the following "What We Do" detail pages. Only the three most recent expertise-type tagged posts will appear at any given time. Here are the following expertise-type tags - to use them, simply add these tags to the "tags" property in the blog:
  * content strategy
  * design
  * engagement tools
