@@ -12,10 +12,10 @@ New blog post properties, and their options:
  * technology
 
 * **Expertise Tags** - These will appear on the following "What We Do" detail pages. Only the three most recent expertise-type tagged posts will appear at any given time. Here are the following expertise-type tags - to use them, simply add these tags to the "tags" property in the blog:
- * content strategy
- * design
- * engagement tools
- * development
+ * Content Strategy
+ * Design
+ * Engagement Tools
+ * Development
 
 ## Team
 Directory Path: `thinkshout > _team`
