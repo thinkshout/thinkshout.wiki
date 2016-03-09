@@ -5,16 +5,20 @@
 Directory Path: `thinkshout > blog > _posts`
 
 New blog post properties, and their options:
-* **category** (Blog posts are filtered by category on the blog landing page, so it's important to categorize blog posts.)
- * Technology and Innovation
- * Strategy and Design
- * Project Management and Process
- * Culture, Community, and Business
-* **expertise** (These will appear on the following "What We Do" detail pages. Only the three most recent "expertise" tagged posts will appear at any given time.)
- * Content Strategy & Metrics
- * Website Design & User Experience
- * CRM & Engagement Tools
- * Web Application Development
+* **Type** 
+Blog posts are filtered by type on the blog landing page, so it's important to categorize blog posts.
+ * culture
+ * process
+ * strategy
+ * technology
+* **expertise tags** 
+These will appear on the following "What We Do" detail pages. Only the three most recent expertise-type tagged posts will appear at any given time. 
+
+Here are the following expertise-type tags - to use them, simply add these tags to the "tags" property in the blog:
+ * content strategy
+ * design
+ * engagement tools
+ * development
 
 ## Team
 Directory Path: `thinkshout > _team`
