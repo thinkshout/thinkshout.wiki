@@ -32,7 +32,7 @@ See above.
 
 **Captions**
 
-This is the basic caption text, place it immediately after the image:  
+This is the basic caption text, place it immediately after the image (inline, no space):  
 `<span class="caption"><i class="fa fa-caret-up"></i>This is a caption</span>`
 
 If you are using it for a `left` or `right` image, place it after the right/left formatting code {:.} and duplicate the formatting code after it, so:  
