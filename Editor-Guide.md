@@ -19,15 +19,16 @@
 `{:.full}` on the line immediately following the image code.
 
 * **left** (floated left with text wrapping, manual width)  
-`{:.left .thirty}` inline, and as the start of the paragraph. 
+`{:.left}` inline (immediately after image tag, no spaces), and as the start of the paragraph. Example:  
+`![logo_1.png]({{ site.baseurl }}/assets/images/blog/logo_1.png){:.left .fifty}`This is the start of the next paragraph
 
 * **right** (same as above but right)
 
 * **center** (centered, no text wrapping, manual width)  
-`{:.center .fifty}` on the line immediately following the image code.
+`{:.center}` on the line immediately following the image code.
 
 * **widths** are for `left`, `right`, and `center`, and are from `ten` through `ninety` in tens. 
-
+`{:.left .fifty}`
 
 **Captions**
 
