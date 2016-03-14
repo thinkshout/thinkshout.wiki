@@ -19,8 +19,8 @@
 `{:.full}` on the line immediately following the image code.
 
 * **left** (floated left with text wrapping, manual width)  
-`{:.left}` inline (immediately after image tag, no spaces), and as the start of the paragraph. Example:  
-`![logo_1.png]({{ site.baseurl }}/assets/images/blog/logo_1.png){:.left .fifty}`This is the start of the next paragraph
+`{:.left}` inline (immediately after image tag, no spaces), and as the start of the paragraph.  
+Example: `![logo_1.png]({{ site.baseurl }}/assets/images/blog/logo_1.png){:.left .fifty}`This is the start of the next paragraph
 
 * **right** (same as above but right)
 
