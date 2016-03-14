@@ -27,6 +27,9 @@ See above.
 * **center** (centered, no text wrapping, manual width)  
 `{:.center .fifty}` on the line immediately following the image code.
 
+* **widths** are for `left`, `right`, and `center`, and are from `ten` through `ninety` in tens. 
+
+
 **Captions**
 
 This is the basic caption text, place it immediately after the image:  
