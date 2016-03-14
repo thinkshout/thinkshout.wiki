@@ -32,5 +32,7 @@ See above.
 This is the basic caption text, place it immediately after the image:  
 `<span class="caption"><i class="fa fa-caret-up"></i>This is a caption</span>`
 
+If you are using it for a `left` or `right` image, place it after the right/left formatting code {:.} and duplicate the formatting code after it, so:  
+`![logo_1.png]({{ site.baseurl }}/assets/images/blog/logo_1.png){:.right .fifty}<span class="caption"><i class="fa fa-caret-up"></i>This is a caption</span>{:.right .fifty}`
 
 
