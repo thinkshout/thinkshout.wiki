@@ -27,5 +27,8 @@ See above.
 * **center** (centered, no text wrapping, manual width)  
 `{:.center .fifty}` on the line immediately following the image code.
 
- 
+**Captions**
+This is the basic caption text, place it immediately after the image: `<span class="caption"><i class="fa fa-caret-up"></i>This is a caption</span>`
+
+
 
