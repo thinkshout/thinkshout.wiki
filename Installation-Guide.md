@@ -6,7 +6,6 @@ Installation:
  - cd into the dir and build the gemset: `cd ~/Sites/thinkshout/` 
  - `rvm gemset create tsdotcom --create`
  - `bundle install`
- - `rake develop`
 
 After that, you can start the watcher program with `cd ~/Sites/thinkshout;rake serve` and the guard program with `cd ~/Sites/thinkshout;guard`
 
