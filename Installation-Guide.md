@@ -9,4 +9,6 @@ Installation:
 
 After that, you can start the watcher program with `cd ~/Sites/thinkshout;rake serve` and the guard program with `cd ~/Sites/thinkshout;guard`
 
-Note: you will need to have [LiveReload](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei) installer to use guard.
+Note: you will need to have [LiveReload](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei) installed to use guard.
+
+When the site compiles, you can view it at [localhost:4000](http://localhost:4000)
