@@ -56,9 +56,9 @@ Start with `template.md`, save it using the desired permalink.md. Basic layout d
 * **cs-intro** is special text and links to start the body content
 
 * **cs-sections** are the blocks of body content and the corresponding images:  
-**section-image** is optional, you can either make it full-width, or floated to the right using _either_ `section-image-right: true` or `section-image-full: true`
-**section-title** is optional
-**section-description** used markdown
+**section-image** is optional, you can either make it full-width, or floated to the right using _either_ `section-image-right: true` or `section-image-full: true`  
+**section-title** is optional  
+**section-description** uses markdown
 
 
 * **cs-cta-url** should be the site link. This will open a new tab by default
