@@ -46,7 +46,7 @@ If you are using it for a `left` or `right` image, place it after the right/left
 Start with `template.md`, save it using the desired permalink.md. Basic layout data is at the top, set `published: true` to enable access to the case study. 
 
 `active: true` will add it to the Our Work index page  
-`active: true` will add it to the homepage
+`featured: true` will add it to the homepage
 
 * **title** is the title seen in the browser tab.
 
