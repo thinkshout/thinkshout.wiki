@@ -1,17 +1,19 @@
-##Topics
+##Blog Posts
+
+###Topics
 * culture (Culture, Community, and Business)
 * process (Project Management and Process)
 * strategy (Strategy and Design)
 * technology (Technology and Innovation)
 
-##Expertise Tags
+###Expertise Tags
 * Content Strategy
 * Design
 * Development
 * Engagement Tools
 * Open Source
 
-##Image Layout 
+**Image Layout**
 `section-image-full:`
 * **block** (default - width of blog text)
 
@@ -39,3 +41,24 @@ If you are using it for a `left` or `right` image, place it after the right/left
 `![logo_1.png]({{ site.baseurl }}/assets/images/blog/logo_1.png){:.right .fifty}<span class="caption"><i class="fa fa-caret-up"></i>This is a caption</span>{:.right .fifty}`
 
 
+##Case Studies
+
+Start with `template.md`, save it using the desired permalink.md. Basic layout data is at the top, set `published: true` to enable access to the case study. `active: true` will add it to the Our Work index page, as well as the homepage, based on the sort order.
+
+* **title** is the title seen in the browser tab.
+
+* **cs-class** is used for special-case web dev, you can leave it blank
+
+* **cs-preview** contains the elements that will be displayed on the homepage and Our Work preview.
+
+* **cs-header** contains the image and text at the top of the detail page
+
+* **cs-intro** is special text and links to start the body content
+
+* **cs-sections** are the blocks of body content and the corresponding images:  
+**section-image** is optional, you can either make it full-width, or floated to the right using _either_ `section-image-right: true` or `section-image-full: true`
+**section-title** is optional
+**section-description** used markdown
+
+
+* **cs-cta-url** should be the site link. This will open a new tab by default
