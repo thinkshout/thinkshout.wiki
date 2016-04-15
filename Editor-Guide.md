@@ -42,13 +42,13 @@ If you are using it for a `left` or `right` image, place it after the right/left
 
 **Header Images**
 
-To add a header image that will be featured in the blog post, add *header-image* to the meta data, followed by the path to the image.
+To add a header image that will be featured in the blog post, add `header-image:` to the meta data, followed by the path to the image.
 
 This will overwrite the current featured blog post header on the blog landing page.
 
 **Homepage Feature**
 
-To set a blog as the featured homepage blog, add *homepage* value to meta data, and set to *true*. Set the *homepage* value to *false* on the previously featured blog, or else the previously featured homepage blog will continue to override the new blog.
+To set a blog as the featured homepage blog, add `homepage` value to meta data, and set to `true`. Set the *homepage* value to `false` on the previously featured blog, or else the previously featured homepage blog will continue to override the new blog.
 
 ##Case Studies
 
