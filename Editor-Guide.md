@@ -40,6 +40,15 @@ This is the basic caption text, place it immediately after the image (inline, no
 If you are using it for a `left` or `right` image, place it after the right/left formatting code {:.} and duplicate the formatting code after it, so:  
 `![logo_1.png]({{ site.baseurl }}/assets/images/blog/logo_1.png){:.right .fifty}<span class="caption"><i class="fa fa-caret-up"></i>This is a caption</span>{:.right .fifty}`
 
+**Header Images**
+
+To add a header image that will be featured in the blog post, add *header-image* to the meta data, followed by the path to the image.
+
+This will overwrite the current featured blog post header on the blog landing page.
+
+**Homepage Feature**
+
+To set a blog as the featured homepage blog, add *homepage* value to meta data, and set to *true*. Set the *homepage* value to *false* on the previously featured blog, or else the previously featured homepage blog will continue to override the new blog.
 
 ##Case Studies
 
