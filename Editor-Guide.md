@@ -48,7 +48,7 @@ This will overwrite the current featured blog post header on the blog landing pa
 
 **Homepage Feature**
 
-To set a blog as the featured homepage blog, add `homepage` value to meta data, and set to `true`. Set the *homepage* value to `false` on the previously featured blog, or else the previously featured homepage blog will continue to override the new blog.
+To set a blog as the featured homepage blog, add `homepage` value to meta data, and set to `true`. Set the `homepage` value to `false` on the previously featured blog, or else the previously featured homepage blog will continue to override the new blog.
 
 ##Case Studies
 
