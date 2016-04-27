@@ -50,6 +50,10 @@ This will overwrite the current featured blog post header on the blog landing pa
 
 To set a blog as the featured homepage blog, add `homepage` value to meta data, and set to `true`. Set the `homepage` value to `false` on the previously featured blog, or else the previously featured homepage blog will continue to override the new blog.
 
+**HTML**
+
+Html must be formatted:  `{% raw %} <your html> {% endraw %}
+
 ##Case Studies
 
 Start with `template.md`, save it using the desired permalink.md. Basic layout data is at the top, set `published: true` to enable access to the case study. 
