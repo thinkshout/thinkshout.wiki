@@ -52,7 +52,7 @@ To set a blog as the featured homepage blog, add `homepage` value to meta data, 
 
 **HTML**
 
-Html must be formatted:  `{% raw %} <your html> {% endraw %}
+Html must be formatted:  `{% raw %} <your html> {% endraw %}`
 
 ##Case Studies
 
