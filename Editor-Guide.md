@@ -77,3 +77,13 @@ Start with `template.md`, save it using the desired permalink.md. Basic layout d
 **section-description** uses markdown
 
 * **cs-cta-url** should be the site link. This will open a new tab by default
+
+##Time Sensitive Content
+
+###Blog Call to Action Blocks
+
+**Content edited here: https://github.com/thinkshout/thinkshout/blob/d92e469e1a61fb9ff202939ba4bdd317ca3423a2/_data/blog-cta.yml**
+
+###Upcoming Events:
+
+**edits:https://github.com/thinkshout/thinkshout/blob/d92e469e1a61fb9ff202939ba4bdd317ca3423a2/_data/events.yml**
