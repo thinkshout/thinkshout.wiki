@@ -16,5 +16,12 @@ If you get Ruby version error messages, you can fix it by installing the version
 1. To build the site, run `bundle exec rake build`.
 2. To serve the site locally, `bundle exec rake serve`.
 
+The site should auto-open a new tab using BrowserSync.  
+If it does not, you may need to install it:  
+`npm install -g browser-sync`
+
+If you don't have NPM, install it with:  
+`brew install npm;npm install -g npm@latest;`
+
 When the site compiles, you can view it at [localhost:3000](http://localhost:3000)  
 (This should auto-open - you may have to refresh the first time it opens)
