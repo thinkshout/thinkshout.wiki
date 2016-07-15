@@ -83,6 +83,10 @@ Start with `template.md`, save it using the desired permalink.md. Basic layout d
 ###Blog Call to Action Blocks
 
 * Content edited here: https://github.com/thinkshout/thinkshout/edit/master/_data/blog-cta.yml
+
+The first CTA block in this file is added to every blog post by default UNLESS you add `cta-id=x` to a particular blog post. In that instance, it will only use the CTA that matches the ID. 
+
+
 ###Upcoming Events:
 
 * Edits:https://github.com/thinkshout/thinkshout/edit/master/_data/events.yml
