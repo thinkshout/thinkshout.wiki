@@ -35,4 +35,5 @@ There is a limit of three.
 * Apply the order to the case studies. For example: 1. (Featured) go into splc.md and apply `order: 1`, 2. apply `order: 2` for hsus-changeforanimals.md, 3. apply `order: 3` for facing-history-redesign.md. 
 * Check to make sure no two case studies have the same order.
 * Apply "featured_text" to the top most case study file.
+
 Here's a [screenshot](https://cloud.githubusercontent.com/assets/6893715/20571416/381ec494-b15c-11e6-8698-a7b9186b422e.png) of the home page case studies, to help clarify how this system works.
