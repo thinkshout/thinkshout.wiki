@@ -4,4 +4,7 @@
 
 # Publishing to staging
 
-If you need to test new features on [staging](stage.thinkshout.com) run `rake publish`. You'll need AWS keys set as environment variables. This will bypass the automated Travis deployment and go directly to AWS. 
+If you need to test new features on [staging](stage.thinkshout.com) run `rake stage`. You'll need AWS keys set as environment variables. This will bypass the automated Travis deployment and go directly to AWS. 
+
+# Publishing to production
+Once features are ready to be go live merge to master. Let the automated deployment run. Test on Staging again. Then merge to [live](https://github.com/thinkshout/thinkshout/tree/live) 
