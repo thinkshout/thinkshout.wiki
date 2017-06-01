@@ -6,8 +6,8 @@ This site uses [Jekyll](http://jekyllrb.com/docs/home/) with compiled Bourbon an
 3. In the root of the project, run `bundle install`.
 
 If you get Ruby version error messages, you can fix it by installing the version of ruby you need:  
-`rbenv install 2.2.4`  
-`rbenv local 2.2.4`  
+`rbenv install 2.3.0`  
+`rbenv local 2.3.0`  
 ...then add the path and rbenv init to your `.profile` or similar:  
 `export PATH="$HOME/.rbenv/bin:$PATH"`  
 `eval "$(rbenv init -)"`
