@@ -1,12 +1,12 @@
-##Blog Posts
+## Blog Posts
 
-###Topics
+### Topics
 * culture (Culture, Community, and Business)
 * process (Project Management and Process)
 * strategy (Strategy and Design)
 * technology (Technology and Innovation)
 
-###Expertise Tags
+### Expertise Tags
 * Content Strategy
 * Design
 * Development
@@ -54,7 +54,7 @@ To set a blog as the featured homepage blog, add `homepage` value to meta data, 
 
 Html must be formatted:  `{% raw %} <your html> {% endraw %}`
 
-##Case Studies
+## Case Studies
 
 Start with `template.md`, save it using the desired permalink.md. Basic layout data is at the top, set `published: true` to enable access to the case study. 
 
@@ -78,15 +78,15 @@ Start with `template.md`, save it using the desired permalink.md. Basic layout d
 
 * **cs-cta-url** should be the site link. This will open a new tab by default
 
-##Time Sensitive Content
+## Time Sensitive Content
 
-###Blog Call to Action Blocks
+### Blog Call to Action Blocks
 
 * Content edited here: https://github.com/thinkshout/thinkshout/edit/master/_data/blog-cta.yml
 
 The first CTA block in this file is added to every blog post by default UNLESS you add `cta-id=x` to a particular blog post. In that instance, it will only use the CTA that matches the ID. 
 
 
-###Upcoming Events:
+### Upcoming Events:
 
 * Edits:https://github.com/thinkshout/thinkshout/edit/master/_data/events.yml
