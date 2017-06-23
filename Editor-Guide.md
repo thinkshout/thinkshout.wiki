@@ -89,4 +89,4 @@ The first CTA block in this file is added to every blog post by default UNLESS y
 
 ### Upcoming Events:
 
-* Edits:https://github.com/thinkshout/thinkshout/edit/master/_data/events.yml
+* Edits: https://github.com/thinkshout/thinkshout/edit/master/_data/events.yml
