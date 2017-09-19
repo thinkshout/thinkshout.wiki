@@ -12,8 +12,10 @@ If you did it right it'll say :
 `USERNAME  wants to merge XX commits into live from master` (that's the correct direction)
 
 Now - if you see 'All checks have passed' and
-```This branch has no conflicts with the base branch
-Merging can be performed automatically.```
+```
+This branch has no conflicts with the base branch
+Merging can be performed automatically.
+```
 
 Click 'Merge Pull request' and then 'confirm merge' and you're done.
 
