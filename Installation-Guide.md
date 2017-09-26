@@ -25,3 +25,9 @@ If you don't have NPM, install it with:
 
 When the site compiles, you can view it at [localhost:3000](http://localhost:3000)  
 (This should auto-open - you may have to refresh the first time it opens)
+
+If the site is reloading slowly, your can edit the following line in your rakefile:
+
+_system 'bundle exec jekyll serve --watch --baseurl="" --drafts --incremental'_
+
+Removing _'--incremental'_ from this line will speed up the reload times. 
