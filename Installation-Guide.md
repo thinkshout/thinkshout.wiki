@@ -27,7 +27,6 @@ When the site compiles, you can view it at [localhost:3000](http://localhost:300
 (This should auto-open - you may have to refresh the first time it opens)
 
 If the site is reloading slowly, your can edit the following line in your rakefile:
-
 `system 'bundle exec jekyll serve --watch --baseurl="" --drafts --incremental'`
 
 Removing `'--incremental'` from this line will speed up the reload times. 
