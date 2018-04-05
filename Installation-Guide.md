@@ -12,7 +12,7 @@ If you get Ruby version error messages, you can fix it by installing the version
 `export PATH="$HOME/.rbenv/bin:$PATH"`  
 `eval "$(rbenv init -)"`
 
-After that run `gem install bundler` to pick up the new version.
+After that run `gem install bundler` and `rbenv rehash` to pick up the new version.
 
 ## Building
 1. To build the site, run `bundle exec rake build`.
