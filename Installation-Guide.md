@@ -25,8 +25,7 @@ If it does not, you may need to install it:
 If you don't have NPM, install it with:  
 `brew install npm;npm install -g npm@latest;`
 
-When the site compiles, you can view it at [localhost:3000](http://localhost:3000)  
-(This should auto-open - you may have to refresh the first time it opens)
+When the site compiles, it will open localhost:3000, but the correct URL is [localhost:4000](http://localhost:4000)
 
 If the site is reloading slowly, your can edit the following line in your rakefile:
 `system 'bundle exec jekyll serve --watch --baseurl="" --drafts --incremental'`
