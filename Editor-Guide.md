@@ -78,8 +78,8 @@ Start with `template.md`, save it using the desired permalink.md. Basic layout d
 **section-color** is optional but recommended (`black-bg` or `gray-bg`)  
 **section-title** is optional  
 **section-description** uses markdown  
-**section-type quote** uses two special fields in place of the title and description - `section-quote` and `section-attribution`. 
-**section-type result** uses a very large list of custom fields. See `template.md` or `splc.md` for an example. 
+**section-type quote** uses two special fields in place of the title and description - `section-quote` and `section-attribution`.  
+**section-type result** uses a very large list of custom fields. See `template.md` or `splc.md` for an example.  
 
 * **cs-cta-url** should be the site link. This will open a new tab by default
 
