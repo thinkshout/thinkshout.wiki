@@ -32,6 +32,8 @@
 * **widths** are for `left`, `right`, and `center`, and are from `ten` through `ninety` in tens. 
 `{:.left .fifty}`
 
+* **section-image1, 2, etc** Can be two or four section images. Otherwise the same as default.
+
 **Captions**
 
 This is the basic caption text, place it immediately after the image (inline, no space):  
