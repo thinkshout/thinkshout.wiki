@@ -75,7 +75,6 @@ Start with `template.md`, save it using the desired permalink.md. Basic layout d
 
 * **cs-sections** are the blocks of body content and the corresponding images:  
 **section-image** is optional, you can either make it full-width, or floated to the right using _either_ `section-image-right: true` or `section-image-full: true`  
-**section-color** is optional but recommended (`black-bg` or `gray-bg`)  
 **section-title** is optional  
 **section-description** uses markdown  
 **section-type quote** uses two special fields in place of the title and description - `section-quote` and `section-attribution`.  
