@@ -5,6 +5,7 @@
 * process (Project Management and Process)
 * strategy (Strategy and Design)
 * technology (Technology and Innovation)
+* spark (The Weekly Spark)
 
 ### Expertise Tags
 * Content Strategy
@@ -48,7 +49,7 @@ To add a header image that will be featured in the blog post, add `header-image:
 
 This will overwrite the current featured blog post header on the blog landing page.
 
-**Homepage Feature**
+**Homepage Features**
 
 Case Studies are pulled in based on `homepage: true` and `order:`. The homepage uses the `featured_impact_text` and `featured_client_name`. 
 
