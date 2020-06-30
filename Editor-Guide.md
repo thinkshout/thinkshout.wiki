@@ -105,4 +105,4 @@ The first CTA block in this file is added to every blog post by default UNLESS y
 Edit alerts at https://github.com/thinkshout/thinkshout/blob/stage/_data/alerts.yml
 
 * only have one alert active at a time
-* `can_dismiss` is styled but does not have the dismiss code or cookie/session data to keep it dismissed. 
+* Set `can_dismiss` to TRUE to enable a close button that sets a 30-day cookie.
