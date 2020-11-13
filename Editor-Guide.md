@@ -15,7 +15,7 @@
 * Open Source
 * many many more
 
-## Author
+### Author
 If you want more than one author on a post, use the syntax:
 ~~~
 author:
