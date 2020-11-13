@@ -15,6 +15,12 @@
 * Open Source
 * many many more
 
+**Author**
+If you want more than one author on a post, use the syntax:
+`author:
+ - rebeccan
+ - jules`
+
 **Type**
 This changes the landing page hero post type from the default of 'Featured blog post' to whatever you want. 
 Example: `type: "Equitable Digital Connections: Featured Post"`
